@@ -403,14 +403,14 @@
     "icon": "UI_ItemIcon_101273",
     "nameTextMapHash": 486821180,
     "rank": 318,
-    "wikiId": -1
+    "wikiId": 13631
   },
   {
     "id": 101274,
     "icon": "UI_ItemIcon_101274",
     "nameTextMapHash": 1891709084,
     "rank": 318,
-    "wikiId": -1
+    "wikiId": 13632
   },
   {
     "id": 101275,
@@ -2543,7 +2543,7 @@
     "rankLevel": 2,
     "nameTextMapHash": 2223054196,
     "rank": 10150,
-    "wikiId": -1
+    "wikiId": 13648
   },
   {
     "id": 112159,
@@ -2551,7 +2551,7 @@
     "rankLevel": 3,
     "nameTextMapHash": 416153004,
     "rank": 10150,
-    "wikiId": -1
+    "wikiId": 13649
   },
   {
     "id": 112160,
@@ -2559,7 +2559,7 @@
     "rankLevel": 4,
     "nameTextMapHash": 2612765932,
     "rank": 10150,
-    "wikiId": -1
+    "wikiId": 13650
   },
   {
     "id": 113001,
@@ -3295,7 +3295,7 @@
     "rankLevel": 4,
     "nameTextMapHash": 1702887612,
     "rank": 11101,
-    "wikiId": -1
+    "wikiId": 13651
   },
   {
     "id": 114001,

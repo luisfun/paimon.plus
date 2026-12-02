@@ -40,7 +40,8 @@ export const teamBuild = (ownedList: AvatarData[], favoriteIds: string[], global
       )
       .map(e => e.id),
   )
-  for (const ids of sortedIdMap) if (ROLL_LIMIT < ids.length) ids.length = ROLL_LIMIT
+  const idsLimit = Math.round(ROLL_LIMIT * (favoriteIds.length + 1))
+  for (const ids of sortedIdMap) if (idsLimit < ids.length) ids.length = idsLimit
   const filteredIds = [...new Set([...sortedIdMap.flat(), ...favoriteIds])]
 
   // 計算に使うリスト

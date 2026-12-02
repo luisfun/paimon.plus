@@ -77,7 +77,7 @@ export const avatar: Avatar[] = [
       { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
       { score: -1, add: [{ elem: ['Pyro', 'Geo'], roll: ['sub'] }] },
       { score: -1, add: [{ elem: ['Pyro', 'Geo'] }] },
-      { score: 4, or: [{ elem: ['Electro', 'Anemo'], roll: ['main'] }, 'Sandrone', 'Wriothesley'] }, // Travelerは氷のみ個別
+      { score: 4, or: [{ elem: ['Electro', 'Anemo'], roll: ['main'] }, 'Sandrone'] }, // 旅人氷・リオセスリのみ個別
     ],
     filter: { score: 6, roll: 'sub' },
   },
@@ -293,25 +293,18 @@ export const avatar: Avatar[] = [
     name: 'Yumemizuki Mizuki',
     score: [1, 0, 0, 0],
     dmg: ['element'],
+    stat: ['EM'],
     explor: ['fly', 2],
     coop: [
       { score: -3, add: ['Bennett', 'Faruzan', { trigger: ['normal'] }] },
+      { score: -1, add: ['Furina'] },
+      { score: 4, add: [[{ group: ['stellar'], elem: ['Cryo'] }, 'Faruzan']] },
       {
-        score: 1,
-        add: [
-          { elem: ['4elem'], roll: ['sub'] },
-          [
-            { elem: ['4elem'], roll: ['sub'] },
-            { elem: ['4elem'], roll: ['sub'] },
-          ],
-          { elem: ['Pyro'] },
-          { elem: ['Hydro'] },
-          { elem: ['Cryo'] },
-          { elem: ['Electro'] },
-        ],
+        score: 5,
+        or: [[{ group: ['stellar'], elem: ['Cryo'] }], [{ elem: ['4elem'], roll: ['sub'] }, { elem: ['4elem'] }]],
       },
     ],
-    filter: { score: 5, roll: 'main' },
+    filter: { score: 6, roll: 'main' },
   },
   {
     name: 'Citlali',
@@ -484,6 +477,21 @@ export const avatar: Avatar[] = [
     name: 'Wriothesley',
     score: [5, 0, 0, 0],
     dmg: ['normal'],
+    coop: [
+      {
+        score: 1,
+        or: [
+          [{ group: ['stellar'] }, { elem: ['Electro'] }],
+          [{ group: ['stellar'], elem: ['Electro'] }],
+          [{ elem: ['Pyro'], roll: ['sub'] }],
+        ],
+      },
+      {
+        score: 2,
+        or: [[{ group: ['stellar'] }, { elem: ['Electro'] }], [{ group: ['stellar'], elem: ['Electro'] }]],
+      },
+    ],
+    filter: { score: 6, roll: 'main' },
   },
   {
     name: 'Neuvillette',
@@ -556,7 +564,10 @@ export const avatar: Avatar[] = [
   {
     name: 'Cyno',
     score: [5, 0, 0, 0],
-    burstDep: 3,
+    burstDep: 1,
+    stat: ['ATK', 'EM'],
+    coop: [{ score: 1, or: [[{ group: ['stellar'] }, { elem: ['Cryo'] }], [{ group: ['stellar'], elem: ['Cryo'] }]] }],
+    filter: { score: 6, roll: 'main' },
   },
   {
     name: 'Tighnari',
@@ -587,8 +598,9 @@ export const avatar: Avatar[] = [
   },
   {
     name: 'Yae Miko',
-    score: [0, 6, 0, 0],
+    score: [0, 5, 0, 0],
     dmg: ['skill'],
+    coop: [{ score: 1, or: [[{ group: ['stellar'] }, { elem: ['Cryo'] }], [{ group: ['stellar'], elem: ['Cryo'] }]] }],
   },
   {
     name: 'Shenhe',
@@ -729,7 +741,11 @@ export const avatar: Avatar[] = [
   {
     name: 'Qiqi',
     score: [0, 0, 0, 4],
-    burstDep: 4,
+    burstDep: 2,
+    coop: [
+      { score: 2, or: [[{ group: ['stellar'] }, { elem: ['Electro'] }], [{ group: ['stellar'], elem: ['Electro'] }]] },
+    ],
+    filter: { score: 6, roll: 'healer' },
   },
   {
     name: 'Diluc',
@@ -1099,6 +1115,9 @@ export const avatar: Avatar[] = [
     name: 'Diona',
     score: [0, 0, 0, 5],
     burstDep: 2,
+    coop: [
+      { score: 1, or: [[{ group: ['stellar'] }, { elem: ['Electro'] }], [{ group: ['stellar'], elem: ['Electro'] }]] },
+    ],
   },
   {
     name: 'Sucrose',
@@ -1156,7 +1175,7 @@ export const avatar: Avatar[] = [
     score: [0, 5, 0, 0],
     burstDep: 3,
     dmg: ['burst'],
-    // trigger: ['normal'],
+    coop: [{ score: 1, or: [[{ group: ['stellar'] }, { elem: ['Cryo'] }], [{ group: ['stellar'], elem: ['Cryo'] }]] }],
   },
   {
     name: 'Xiangling',
@@ -1206,7 +1225,7 @@ export const avatar: Avatar[] = [
   {
     name: 'Traveler',
     elem: 'Cryo',
-    score: [2.1, 0, 0, 0], // 一旦風拡散によるsubは無視
+    score: [2, 0, 0, 0], // 一旦風拡散によるsubは無視
     group: ['stellar'],
     burstDep: 2,
     coop: [

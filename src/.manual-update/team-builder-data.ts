@@ -1225,17 +1225,21 @@ export const avatar: Avatar[] = [
   {
     name: 'Traveler',
     elem: 'Cryo',
-    score: [2, 0, 0, 0], // 一旦風拡散によるsubは無視
+    score: [2, 2, 0, 0], // 一旦風拡散によるsubは無視
     group: ['stellar'],
     burstDep: 2,
     coop: [
       { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
       { score: -2, add: [{ elem: ['Pyro', 'Geo'], roll: ['sub'] }] },
-      { score: -0.1, add: ['Vodyanitsa'] }, // 調節
       { score: 4, add: ['Odette', 'Alyosha'] }, // 元々よそのバフ
-      { score: 5, add: [{ elem: ['Electro'], roll: ['sub'] }] }, // ちょっと高い？
+      { score: 5, add: [[{ elem: ['Electro'], roll: ['sub'] }, { roll: ['sub', 'support'] }]] }, // ちょっと高い？
+      // sub
+      { score: -3, add: [{ roll: ['main'] }] },
+      { score: -4, add: [['Odette', { roll: ['main'] }]] }, // Odette側で考慮済み
+      { score: -4, add: [['Alyosha', { roll: ['main'] }]] },
+      { score: 7, or: ['Yumemizuki Mizuki'] },
     ],
-    filter: { score: 6.1, roll: 'main' },
+    filter: { score: 6.1, roll: 'sub' },
   },
   {
     name: 'Traveler',

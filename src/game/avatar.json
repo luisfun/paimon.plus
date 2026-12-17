@@ -56,6 +56,118 @@
     "wikiId": 11162
   },
   {
+    "key": "Anastasya",
+    "id": 10000149,
+    "qualityType": "QUALITY_ORANGE",
+    "weaponType": "WEAPON_BOW",
+    "nameTextMapHash": 618784050,
+    "skillDepotId": 14901,
+    "element": "Ice",
+    "consts": [
+      "UI_Talent_S_Anastasya_01",
+      "UI_Talent_S_Anastasya_02",
+      "UI_Talent_U_Anastasya_01",
+      "UI_Talent_S_Anastasya_03",
+      "UI_Talent_U_Anastasya_02",
+      "UI_Talent_S_Anastasya_04"
+    ],
+    "skills": [
+      {
+        "id": 11491,
+        "icon": "Skill_A_02",
+        "proud": 14931
+      },
+      {
+        "id": 11492,
+        "icon": "Skill_S_Anastasya_01",
+        "proud": 14932
+      },
+      {
+        "id": 11495,
+        "icon": "Skill_E_Anastasya_01",
+        "proud": 14939
+      }
+    ],
+    "costumes": [],
+    "allCosts": {
+      "promoteCoin": 420000,
+      "skillCoin": 4957500,
+      "materials": {
+        "101273": 168,
+        "104161": 1,
+        "104162": 9,
+        "104163": 9,
+        "104164": 6,
+        "104319": 3,
+        "104365": 9,
+        "104366": 63,
+        "104367": 114,
+        "112149": 36,
+        "112150": 96,
+        "112151": 129,
+        "113093": 46,
+        "113095": 18
+      }
+    },
+    "wikiId": 13830
+  },
+  {
+    "key": "Danica",
+    "id": 10000147,
+    "qualityType": "QUALITY_ORANGE",
+    "weaponType": "WEAPON_CLAYMORE",
+    "nameTextMapHash": 2044438002,
+    "skillDepotId": 14701,
+    "element": "Electric",
+    "consts": [
+      "UI_Talent_S_Danica_01",
+      "UI_Talent_S_Danica_02",
+      "UI_Talent_U_Danica_02",
+      "UI_Talent_S_Danica_03",
+      "UI_Talent_U_Danica_01",
+      "UI_Talent_S_Danica_04"
+    ],
+    "skills": [
+      {
+        "id": 11471,
+        "icon": "Skill_A_04",
+        "proud": 14731
+      },
+      {
+        "id": 11472,
+        "icon": "Skill_S_Danica_01",
+        "proud": 14732
+      },
+      {
+        "id": 11475,
+        "icon": "Skill_E_Danica_01",
+        "proud": 14739
+      }
+    ],
+    "costumes": [],
+    "allCosts": {
+      "promoteCoin": 420000,
+      "skillCoin": 4957500,
+      "materials": {
+        "101276": 168,
+        "104141": 1,
+        "104142": 9,
+        "104143": 9,
+        "104144": 6,
+        "104319": 3,
+        "104371": 9,
+        "104372": 63,
+        "104373": 114,
+        "112146": 36,
+        "112147": 96,
+        "112148": 129,
+        "113088": 18,
+        "113097": 46
+      }
+    },
+    "wikiId": 13836
+  },
+  {
     "key": "Vesna",
     "id": 10000143,
     "qualityType": "QUALITY_ORANGE",

@@ -3298,6 +3298,22 @@
     "wikiId": 13651
   },
   {
+    "id": 113095,
+    "icon": "UI_ItemIcon_113095",
+    "rankLevel": 5,
+    "nameTextMapHash": 1312145668,
+    "rank": 11101,
+    "wikiId": -1
+  },
+  {
+    "id": 113097,
+    "icon": "UI_ItemIcon_113097",
+    "rankLevel": 4,
+    "nameTextMapHash": 791344348,
+    "rank": 11101,
+    "wikiId": -1
+  },
+  {
     "id": 114001,
     "icon": "UI_ItemIcon_114001",
     "rankLevel": 2,

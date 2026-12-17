@@ -1368,6 +1368,29 @@
     "wikiId": 1979
   },
   {
+    "id": 12517,
+    "icon": "UI_EquipIcon_Claymore_Anchor",
+    "rankLevel": 5,
+    "nameTextMapHash": 86159539,
+    "weaponType": "WEAPON_CLAYMORE",
+    "allCosts": {
+      "promoteCoin": 225000,
+      "materials": {
+        "112149": 15,
+        "112150": 23,
+        "112151": 27,
+        "112152": 23,
+        "112153": 27,
+        "112154": 41,
+        "114085": 5,
+        "114086": 14,
+        "114087": 14,
+        "114088": 6
+      }
+    },
+    "wikiId": -1
+  },
+  {
     "id": 12516,
     "icon": "UI_EquipIcon_Claymore_CrystallineSword",
     "rankLevel": 5,
@@ -1619,6 +1642,29 @@
       }
     },
     "wikiId": 1953
+  },
+  {
+    "id": 12438,
+    "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+    "rankLevel": 4,
+    "nameTextMapHash": 986027107,
+    "weaponType": "WEAPON_CLAYMORE",
+    "allCosts": {
+      "promoteCoin": 150000,
+      "materials": {
+        "112149": 10,
+        "112150": 15,
+        "112151": 18,
+        "112158": 15,
+        "112159": 18,
+        "112160": 27,
+        "114061": 3,
+        "114062": 9,
+        "114063": 9,
+        "114064": 4
+      }
+    },
+    "wikiId": -1
   },
   {
     "id": 12436,
@@ -2395,6 +2441,29 @@
       }
     },
     "wikiId": 2023
+  },
+  {
+    "id": 15517,
+    "icon": "UI_EquipIcon_Bow_Ullr",
+    "rankLevel": 5,
+    "nameTextMapHash": 405838867,
+    "weaponType": "WEAPON_BOW",
+    "allCosts": {
+      "promoteCoin": 225000,
+      "materials": {
+        "112146": 15,
+        "112147": 23,
+        "112148": 27,
+        "112158": 23,
+        "112159": 27,
+        "112160": 41,
+        "114093": 5,
+        "114094": 14,
+        "114095": 14,
+        "114096": 6
+      }
+    },
+    "wikiId": -1
   },
   {
     "id": 15516,

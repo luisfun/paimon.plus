@@ -2,6 +2,59 @@ import type { Avatar } from '@components/team-builder/types'
 
 export const avatar: Avatar[] = [
   {
+    name: 'Anastasya',
+    score: [3, 1, 0, 0],
+    group: ['stellar'],
+    dmg: ['element'],
+    stat: ['ATK', 'EM'],
+    coop: [
+      { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
+      { score: -1, add: [{ elem: ['Pyro', 'Geo'], roll: ['main', 'sub'] }] },
+      { score: -1, add: [{ elem: ['Pyro', 'Geo'] }] },
+      {
+        score: 4,
+        or: [
+          [{ elem: ['Electro', 'Anemo'], roll: ['sub'] }, { roll: ['sub', 'support'] }],
+          { group: ['stellar'], elem: ['Electro', 'Anemo'], roll: ['main'] },
+          'Cyno',
+          'Yumemizuki Mizuki',
+          [
+            { group: ['stellar'], elem: ['Cryo'], roll: ['main'] },
+            { elem: ['Electro'], roll: ['sub'] },
+          ],
+          ['Wriothesley', { elem: ['Electro'], roll: ['sub'] }],
+        ],
+      },
+    ],
+    filter: { score: 6, roll: 'main' },
+  },
+  {
+    name: 'Danica',
+    score: [1, 0, 0, 0.9], // 実際は3はありそうだが、組み合わせを重視するために2
+    group: ['stellar'],
+    dmg: ['element'],
+    stat: ['ATK'],
+    coop: [
+      { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
+      { score: -1, add: [{ elem: ['Pyro', 'Geo'], roll: ['main', 'sub'] }] },
+      { score: -1, add: [{ elem: ['Pyro', 'Geo'] }] },
+      { score: 0.1, add: [{ roll: ['main'] }] }, // ロジック回避 healer:2
+      { score: 1, or: [[{ roll: ['main'] }, { elem: ['Electro'] }], { roll: ['main'], elem: ['Electro'] }] }, // healerの元素チャージ補助
+      {
+        score: 4,
+        or: [
+          [
+            { elem: ['Electro'], roll: ['main'] },
+            { elem: ['Cryo'], roll: ['sub'] },
+          ],
+          [{ elem: ['Cryo'], roll: ['main'] }],
+          [{ elem: ['Cryo'], roll: ['sub'] }, { roll: ['healer'] }],
+        ],
+      },
+    ],
+    filter: { score: 6, roll: 'healer' },
+  },
+  {
     name: 'Mitya',
     score: [2, 1, 0, 0], // 実際は3はありそうだが、組み合わせを重視するために2
     group: ['stellar'],
@@ -77,7 +130,19 @@ export const avatar: Avatar[] = [
       { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
       { score: -1, add: [{ elem: ['Pyro', 'Geo'], roll: ['sub'] }] },
       { score: -1, add: [{ elem: ['Pyro', 'Geo'] }] },
-      { score: 4, or: [{ elem: ['Electro', 'Anemo'], roll: ['main'] }, 'Sandrone'] }, // 旅人氷・リオセスリのみ個別
+      {
+        score: 4,
+        or: [
+          { group: ['stellar'], elem: ['Electro', 'Anemo'], roll: ['main'] },
+          'Cyno',
+          'Yumemizuki Mizuki',
+          [
+            { group: ['stellar'], elem: ['Cryo'], roll: ['main'] },
+            { elem: ['Electro'], roll: ['sub'] },
+          ],
+          ['Wriothesley', { elem: ['Electro'], roll: ['sub'] }],
+        ],
+      },
     ],
     filter: { score: 6, roll: 'sub' },
   },
@@ -91,12 +156,15 @@ export const avatar: Avatar[] = [
       { score: -2, add: [{ trigger: ['normal'] }] },
       { score: -1, add: [{ elem: ['Pyro', 'Geo'] }] },
       {
-        score: 2,
-        add: [{ elem: ['Electro'] }, { elem: ['Electro'], roll: ['sub'] }],
+        score: 1,
         or: [
           [{ elem: ['Electro'] }, { elem: ['Electro'] }],
           [{ elem: ['Electro'] }, { elem: ['Cryo'] }],
         ],
+      },
+      {
+        score: 2,
+        add: [{ elem: ['Electro'] }, { elem: ['Electro'], roll: ['sub'] }],
       },
     ],
     filter: { score: 6, roll: 'main' },
@@ -475,20 +543,17 @@ export const avatar: Avatar[] = [
   },
   {
     name: 'Wriothesley',
-    score: [5, 0, 0, 0],
+    score: [3, 0, 0, 0],
     dmg: ['normal'],
     coop: [
+      { score: -1, add: [{ elem: ['Pyro'], roll: ['sub'] }] }, //調節用
       {
-        score: 1,
+        score: 3,
         or: [
           [{ group: ['stellar'] }, { elem: ['Electro'] }],
           [{ group: ['stellar'], elem: ['Electro'] }],
           [{ elem: ['Pyro'], roll: ['sub'] }],
         ],
-      },
-      {
-        score: 2,
-        or: [[{ group: ['stellar'] }, { elem: ['Electro'] }], [{ group: ['stellar'], elem: ['Electro'] }]],
       },
     ],
     filter: { score: 6, roll: 'main' },
@@ -1225,17 +1290,17 @@ export const avatar: Avatar[] = [
   {
     name: 'Traveler',
     elem: 'Cryo',
-    score: [2, 2, 0, 0], // 一旦風拡散によるsubは無視
+    score: [2, 2, 0, 0],
     group: ['stellar'],
     burstDep: 2,
     coop: [
       { score: -2, add: [{ group: ['moonsign'] }] }, // たぶん相性よくない？（検証不足）
       { score: -2, add: [{ elem: ['Pyro', 'Geo'], roll: ['sub'] }] },
-      { score: 4, add: ['Odette', 'Alyosha'] }, // 元々よそのバフ
-      { score: 5, add: [[{ elem: ['Electro'], roll: ['sub'] }, { roll: ['sub', 'support'] }]] }, // ちょっと高い？
+      { score: 4, add: ['Alyosha'] }, // 元々よそのバフ
+      { score: 4, add: [[{ elem: ['Electro'], roll: ['sub'] }, { roll: ['sub', 'support'] }]] },
       // sub
       { score: -3, add: [{ roll: ['main'] }] },
-      { score: -4, add: [['Odette', { roll: ['main'] }]] }, // Odette側で考慮済み
+      { score: -4, add: [[{ roll: ['main'] }]] },
       { score: -4, add: [['Alyosha', { roll: ['main'] }]] },
       { score: 7, or: ['Yumemizuki Mizuki'] },
     ],
